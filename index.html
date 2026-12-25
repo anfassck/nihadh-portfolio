@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nihad V — Architectural &amp; Interior Designer | Portfolio</title>
+  <meta name="description" content="Architectural & Interior Design portfolio of Nihad V (Enshells Dzigns, Dubai, UAE). AutoCAD drafting, 3ds Max V-Ray exterior & interior visualizations, SketchUp + AI concepts, and technical sheets." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" aria-label="Nihad V Home">
+        <span class="brand-mark">N</span>
+        <span class="brand-text">
+          <span class="brand-name">Nihad V.</span>
+          <span class="brand-sub">Enshells Dzigns</span>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary Navigation">
+        <a href="#about">About</a>
+        <a href="#exterior">Exterior 3D</a>
+        <a href="#interior">Interiors</a>
+        <a href="#ai-concepts">SketchUp + AI</a>
+        <a href="#cad">CAD Archive</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <a class="nav-cta" href="Nihad%20v%20portfolio.pdf" download>
+        <span>PDF</span>
+        <span aria-hidden="true">↓</span>
+      </a>
+
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle Menu" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="hero-circle" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="reveal visible">
+          <span class="hero-eyebrow">Architectural &amp; Interior Designer · Dubai, UAE</span>
+          <h1 class="hero-title">
+            creative<br />
+            <em>Portfolio.</em>
+          </h1>
+          <p class="hero-lead">
+            Spatial storytelling grounded in civil engineering precision — combining <strong>AutoCAD working drawings</strong>, photorealistic <strong>3ds Max + V-Ray</strong> interiors &amp; exteriors, and atmospheric <strong>SketchUp + AI</strong> concepts across all 49 plates of Nihad V's portfolio.
+          </p>
+          <div class="hero-actions">
+            <a href="#exterior" class="btn-primary">Explore Selected Works <span aria-hidden="true">→</span></a>
+            <a href="Nihad%20v%20portfolio.pdf" target="_blank" rel="noopener" class="btn-secondary">Open Original PDF</a>
+          </div>
+          <div class="hero-stats">
+            <div>
+              <div class="stat-value">49</div>
+              <div class="stat-label">Portfolio Plates</div>
+            </div>
+            <div>
+              <div class="stat-value">21</div>
+              <div class="stat-label">CAD Sheets</div>
+            </div>
+            <div>
+              <div class="stat-value">20</div>
+              <div class="stat-label">3D Case Studies</div>
+            </div>
+            <div>
+              <div class="stat-value">6</div>
+              <div class="stat-label">Core Software</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-visual reveal visible">
+          <div class="hero-main-frame" data-hero-zoom="ai-monsoon" role="button" tabindex="0" aria-label="Inspect Tropical Contemporary Monsoon Render">
+            <img src="assets/ai/tropical-monsoon-a.jpg" alt="Tropical Contemporary Monsoon Residence by Nihad V" />
+            <div class="hero-caption-chip">
+              <div>
+                <strong>Tropical Contemporary — Monsoon</strong>
+                <span>Featured SketchUp + AI Concept</span>
+              </div>
+              <span>View ↗</span>
+            </div>
+          </div>
+          <div class="hero-float-card" data-hero-zoom="living-organic" role="button" tabindex="0" aria-label="Inspect Organic Circular Window Living Room">
+            <img src="assets/interior/living-01-a.jpg" alt="Organic circular window living room render" />
+            <p>3ds Max Interior · LIV 01</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About, Software & Education -->
+    <section class="section section-alt" id="about">
+      <div class="container about-grid">
+        <aside class="portrait-card reveal">
+          <div class="portrait-ring">
+            <img src="assets/brand/portrait.png" alt="Portrait of Nihad V, Architectural and Interior Designer" />
+          </div>
+          <h2 class="portrait-name">Nihad V</h2>
+          <p class="portrait-role">Architectural &amp; Interior Designer</p>
+          <div class="portrait-meta">
+            <span class="meta-pill">Dubai, UAE</span>
+            <span class="meta-pill">Diploma in Civil Eng.</span>
+            <span class="meta-pill">Interior Design</span>
+          </div>
+        </aside>
+
+        <div class="about-content reveal">
+          <span class="section-index">01 / Profile &amp; Credentials</span>
+          <p class="about-bio" id="aboutBio"></p>
+
+          <h3>Software &amp; Workflow</h3>
+          <div class="software-grid" id="softwareGrid"></div>
+
+          <h3>Education &amp; Training</h3>
+          <div class="edu-list" id="educationList"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3ds Max Exterior Showcase -->
+    <section class="section" id="exterior">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-index">02 / 3ds Max + V-Ray</span>
+            <h2 class="section-title">Exterior <em>Visualizations</em></h2>
+          </div>
+          <p class="section-desc">
+            Residential facades spanning Kerala vernacular clay-tile roofs, colonial gables, cantilevered contemporary duplexes, and golden-hour courtyards. Click any thumbnail to switch angles or zoom full-screen.
+          </p>
+        </div>
+        <div class="exterior-grid" id="exteriorGrid"></div>
+      </div>
+    </section>
+
+    <!-- 3ds Max Interior Showcase -->
+    <section class="section section-alt" id="interior">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-index">03 / 3ds Max + V-Ray</span>
+            <h2 class="section-title">Interior <em>Spaces</em></h2>
+          </div>
+          <p class="section-desc">
+            Warm living lounges, brick-and-timber dining courts, architectural bedrooms, bespoke modular kitchens, and spa-grade bathrooms crafted with realistic light and materiality.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="interiorFilters" role="tablist" aria-label="Filter interior spaces">
+          <button class="filter-pill active" data-filter="all">All Spaces (11)</button>
+          <button class="filter-pill" data-filter="living">Living (2)</button>
+          <button class="filter-pill" data-filter="dining">Dining &amp; Stair (1)</button>
+          <button class="filter-pill" data-filter="bedrooms">Bedrooms (3)</button>
+          <button class="filter-pill" data-filter="kitchens">Kitchens (3)</button>
+          <button class="filter-pill" data-filter="bathrooms">Bathrooms (2)</button>
+        </div>
+
+        <div class="interior-grid" id="interiorGrid"></div>
+      </div>
+    </section>
+
+    <!-- SketchUp + AI Concept Lab -->
+    <section class="section" id="ai-concepts">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-index">04 / SketchUp + AI</span>
+            <h2 class="section-title">Concept <em>Atmospheres</em></h2>
+          </div>
+          <p class="section-desc">
+            Rapid architectural massing transformed into evocative daylight, monsoon, and twilight studies — including additional interior mood compositions from the closing plates.
+          </p>
+        </div>
+        <div class="ai-grid" id="aiGrid"></div>
+      </div>
+    </section>
+
+    <!-- AutoCAD Technical Drafting Archive -->
+    <section class="section section-light cad-section" id="cad">
+      <div class="container">
+        <div class="section-header reveal">
+          <div>
+            <span class="section-index">05 / Technical Documentation</span>
+            <h2 class="section-title">AutoCAD <em>Drafting Archive</em></h2>
+          </div>
+          <p class="section-desc">
+            All 21 full-resolution CAD sheets — residential, commercial &amp; sacred proposals, municipal sanction drawings, architectural sections, structural grids, MEP electrical layouts, landscaping, and material isometrics. Click any sheet to open the pan &amp; zoom blueprint inspector.
+          </p>
+        </div>
+
+        <div class="filter-bar reveal" id="cadFilters" role="tablist" aria-label="Filter CAD drawings">
+          <button class="filter-pill active" data-cad-filter="all">All Sheets (21)</button>
+          <button class="filter-pill" data-cad-filter="proposals">Building Proposals (7)</button>
+          <button class="filter-pill" data-cad-filter="details">Sanction &amp; Sections (6)</button>
+          <button class="filter-pill" data-cad-filter="structural">Grids, MEP &amp; Site (8)</button>
+        </div>
+
+        <div class="cad-grid" id="cadGrid"></div>
+      </div>
+    </section>
+
+    <!-- Contact & Inquiry -->
+    <section class="contact-section" id="contact">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="reveal">
+            <span class="contact-eyebrow">06 / Get in Touch</span>
+            <h2 class="contact-title">Let's design something <em>timeless.</em></h2>
+            <p class="contact-lead">
+              Available for architectural drafting, 3D exterior &amp; interior visualization, residential planning, and freelance collaborations in Dubai, UAE and remotely worldwide.
+            </p>
+
+            <div class="contact-cards">
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row-label">Phone / WhatsApp</span>
+                  <a href="tel:+971524194266" class="contact-row-val">+971 52 41 94 266</a>
+                </div>
+                <button class="copy-btn" data-copy="+971 52 41 94 266">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row-label">Email</span>
+                  <a href="mailto:nih4d@gmail.com" class="contact-row-val">nih4d@gmail.com</a>
+                </div>
+                <button class="copy-btn" data-copy="nih4d@gmail.com">Copy</button>
+              </div>
+
+              <div class="contact-row">
+                <div>
+                  <span class="contact-row-label">Location</span>
+                  <span class="contact-row-val">Dubai, United Arab Emirates</span>
+                </div>
+                <a class="copy-btn" href="Nihad%20v%20portfolio.pdf" download>PDF ↓</a>
+              </div>
+            </div>
+
+            <div class="contact-socials">
+              <a href="https://www.instagram.com/enshells_dzigns/" target="_blank" rel="noopener" class="social-pill">
+                Instagram · @enshells_dzigns ↗
+              </a>
+              <a href="https://www.linkedin.com/in/nihad-v" target="_blank" rel="noopener" class="social-pill">
+                LinkedIn · nihad-v ↗
+              </a>
+            </div>
+          </div>
+
+          <div class="contact-right reveal">
+            <img src="assets/brand/contact-still.jpg" alt="Architectural interior vignette" class="contact-still" />
+            <form class="inquiry-form" id="inquiryForm">
+              <h3>Start a Project Inquiry</h3>
+              <div class="field">
+                <label for="inqName">Your Name</label>
+                <input type="text" id="inqName" placeholder="e.g. Arun / Studio Name" required />
+              </div>
+              <div class="field">
+                <label for="inqService">Project Scope</label>
+                <select id="inqService">
+                  <option>Architectural Planning &amp; CAD Sheets</option>
+                  <option>3D Exterior Visualization</option>
+                  <option>Interior Design &amp; 3D Renders</option>
+                  <option>SketchUp + AI Concept Package</option>
+                  <option>Full-Time / Freelance Role</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="inqMessage">Project Brief</label>
+                <textarea id="inqMessage" rows="3" placeholder="Site size, style preference, or timeline..." required></textarea>
+              </div>
+              <div class="form-actions">
+                <button type="button" class="btn-gold" id="sendWhatsapp">Send on WhatsApp</button>
+                <button type="submit" class="btn-outline-light">Send via Email</button>
+              </div>
+            </form>
+          </div>
+        </div>
+
+        <div class="footer-bottom">
+          <span>© 2026 NIHAD V · ENSHELLS DZIGNS</span>
+          <span>ALL 49 PORTFOLIO PLATES ADAPTED FROM ORIGINAL PDF</span>
+          <a href="#top">BACK TO TOP ↑</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full-Screen Lightbox / CAD Pan & Zoom Inspector -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image and Drawing Inspector">
+    <div class="lb-topbar">
+      <div class="lb-title-group">
+        <div class="lb-code" id="lbCode"></div>
+        <div class="lb-title" id="lbTitle"></div>
+      </div>
+      <div class="lb-controls">
+        <button class="lb-btn" id="zoomOut" title="Zoom Out">−</button>
+        <button class="lb-btn" id="zoomReset" title="Reset Zoom">100%</button>
+        <button class="lb-btn" id="zoomIn" title="Zoom In">+</button>
+        <button class="lb-btn" id="lbClose" title="Close (Esc)">✕</button>
+      </div>
+    </div>
+
+    <div class="lb-stage" id="lbStage">
+      <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous image">‹</button>
+      <img id="lbImage" src="" alt="" draggable="false" />
+      <button class="lb-nav lb-next" id="lbNext" aria-label="Next image">›</button>
+    </div>
+
+    <div class="lb-footer">
+      <span id="lbCaption"></span>
+      <span class="lb-counter" id="lbCounter"></span>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
